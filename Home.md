@@ -1,0 +1,1 @@
+the home energy trading system is a multi agent, automated house system that tracks energy usage and attempts too find the best price. 
