@@ -8,8 +8,8 @@ The basic design of the system uses 4 agents: a "Home" agent and 3 "Retailer" ag
 * Sends messages to retailer to receive price.
 ### Retailer Agent
 * Two state system:
-*     Idle: waits for messages from external agents, does not handle any functionality (saving system resources),
-*     Negotiating: Responds to any and all messages it has received, calculates costs and negotiates trades. Returns to idle state when no more messages.
+** Idle: waits for messages from external agents, does not handle any functionality (saving system resources),
+** Negotiating: Responds to any and all messages it has received, calculates costs and negotiates trades. Returns to idle state when no more messages.
 ### Appliance Agents (OPTIONAL)
 * Holds a double kilowatt_hours,
 * Negative means produce.
