@@ -8,9 +8,9 @@ The basic design of the system uses 4 agents: a "Home" agent and 3 "Retailer" ag
 * Sends messages to retailer to receive price.
 ### Retailer Agent
 * Two state system:
-**     Waits for a request from the Home Agent,
-**     Responds with pricing,
-**     Waits for reply.
+* *     Waits for a request from the Home Agent,
+* *     Responds with pricing,
+* *     Waits for reply.
 ### Appliance Agents (OPTIONAL)
 * Holds a double kilowatt_hours,
 * Negative means produce.
