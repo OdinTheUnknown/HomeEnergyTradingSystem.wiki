@@ -1,19 +1,19 @@
 # design
-the basic design of the system uses 4 agents, a home agent and 3 retailer agents with a sniffer agent too show messages. this can be extended for the home and retailer too enter negotiatins for the best price and by giving agents too appliances.
+The basic design of the system uses 4 agents: a "Home" agent and 3 "Retailer" agents with a Sniffer agent to display sent messages. this can be extended for the Home and Retailer to enter negotiations for the best price and by giving agents appliances, which would communicate with home agents and determine the energy it requires.
 ## Agents
 ### Home Agent
-* buys electricity from the retailers. 
-* has a GUI for user interface
-* ticker behaviour too wait a resniable amount of time between finding better prices
-* sends messages too retailer too receive price
+* Buys electricity from the retailers, 
+* Has a GUI for user interface,
+* Ticker behavior to wait a reasonable amount of time between finding better prices,
+* Sends messages to retailer to receive price.
 ### Retailer Agent
-* two state system:
-*     waits for a request from the Home Agent
-*     responds with pricing
-*     waits for reply
+* Two state system:
+**     Waits for a request from the Home Agent,
+**     Responds with pricing,
+**     Waits for reply.
 ### Appliance Agents (OPTIONAL)
-* holds a double kilowatt_hours
-* negative means produce
+* Holds a double kilowatt_hours,
+* Negative means produce.
 
 ### Design Notes
 
