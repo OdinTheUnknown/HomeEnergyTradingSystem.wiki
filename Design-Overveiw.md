@@ -16,8 +16,8 @@ The basic design of the system uses 4 agents: a "Home" agent and 3 "Retailer" ag
 
 ### Design Notes
 
-![Design Page One](https://imgur.com/hXYPXdY)
+![Design Page One](https://i.imgur.com/hXYPXdY.png)
 
-![Design Page Two](https://imgur.com/BQ0hLed)
+![Design Page Two](https://i.imgur.com/BQ0hLed.png)
 
-![Design Page Three](https://imgur.com/JUX3aPb)
+![Design Page Three](https://i.imgur.com/JUX3aPb.png)
